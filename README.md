@@ -8,7 +8,7 @@ To automate the detection of citrus plant diseases using image classification te
 
 ## 📂 Dataset
 
-- Source: Local dataset (`Leaves/` directory)
+- Source: Local dataset (`Leaves from kaggle/` directory)
 - Categories:
   - Healthy
   - Canker
