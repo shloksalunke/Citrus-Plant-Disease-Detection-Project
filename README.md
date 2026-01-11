@@ -1,4 +1,4 @@
-# 🍊 Citrus Plant Disease Detection using CNN
+ 🍊 Citrus Plant Disease Detection using CNN
 
 This is a mini-project developed by **Shlok Salunke** that detects various citrus leaf diseases using Convolutional Neural Networks (CNN) with TensorFlow/Keras.
 
